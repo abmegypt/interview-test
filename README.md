@@ -41,18 +41,6 @@ The system will consist of two parts:
 
 ---
 
-### Notes
-
-The main goal is not to “solve” Google’s captcha in the real world, but to show that you can:
-
-* Automate browser actions.
-* Read and interpret an image grid.
-* Split one big image into smaller pieces.
-* Communicate with a server endpoint.
-* Combine everything into a working flow.
-
----
-
 ### Hints (How the Captcha Grid Works)
 
 These details explain how Google builds the image challenge. Understanding them will save time when designing the solution:
@@ -73,8 +61,3 @@ These details explain how Google builds the image challenge. Understanding them 
 
 If any information is missing or unclear, you can make reasonable assumptions as long as they align with the overall problem. For example, you may assume where to store files, how to name them, or the exact threshold value for brightness classification.
 
----
-
-✅ This keeps the task clear, structured, and professional while still being easy to follow.
-
-Would you like me to also **shorten this into a 1-minute spoken summary** that you could use if the interviewer asks you to quickly explain the task without reading the whole description?
